@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-15T18:13:07.654Z",
+  "last_updated": "2026-11-22T18:50:22.390Z",
   "summary": {
     "total_incidents": 0,
     "exchanges_monitored": 3,
@@ -8,11 +8,11 @@
   "incidents": [],
   "trust_scores": [
     {
-      "timestamp": "2026-11-15T18:13:00.921Z",
+      "timestamp": "2026-11-22T18:50:15.636Z",
       "exchange": "Binance",
       "trust_score": 10,
       "trust_score_rank": 4,
-      "trade_volume_24h_btc": 152853.97249481577,
+      "trade_volume_24h_btc": 129761.89890225975,
       "year_established": 2017,
       "country": "Cayman Islands",
       "url": "https://www.binance.com/",
@@ -20,11 +20,11 @@
       "category": "trust_score"
     },
     {
-      "timestamp": "2026-11-15T18:13:03.254Z",
+      "timestamp": "2026-11-22T18:50:18.010Z",
       "exchange": "Kraken",
       "trust_score": 10,
       "trust_score_rank": 3,
-      "trade_volume_24h_btc": 23142.94511153488,
+      "trade_volume_24h_btc": 12223.325683264547,
       "year_established": 2011,
       "country": "United States",
       "url": "https://www.kraken.com/",
@@ -32,7 +32,7 @@
       "category": "trust_score"
     },
     {
-      "timestamp": "2026-11-15T18:13:05.610Z",
+      "timestamp": "2026-11-22T18:50:20.334Z",
       "exchange": "Bybit (Futures)",
       "trust_score": 0,
       "trust_score_rank": null,
